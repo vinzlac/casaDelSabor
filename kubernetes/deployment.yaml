@@ -20,7 +20,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: agent
-          image: ghcr.io/vinzlac/casadelsabor:ab12d430cb385e732a7b1d93b185e62717efc359
+          image: ghcr.io/vinzlac/casadelsabor:5d2804a871413be89ce1d42647c156c31ec50513
           imagePullPolicy: Always
           ports:
             - name: http
