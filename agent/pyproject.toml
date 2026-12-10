@@ -3,7 +3,7 @@ name = "casa-del-sabor-agent"
 version = "1.0.0"
 description = "Agent RAG pour le restaurant Casa del Sabor"
 readme = "README.md"
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.15,<3.16"
 dependencies = [
     "fastapi>=0.115.6",
     "uvicorn[standard]>=0.34.0",

@@ -1,4 +1,4 @@
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 # Installer curl et autres dépendances système
 RUN apt-get update && apt-get install -y \
