@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { MapPin, Phone, Mail, Globe, Instagram, Facebook, Clock, Train, Bike, Car } from 'lucide-react';
+import { MapPin, Phone, Mail, Globe, Clock, Train, Bike, Car } from 'lucide-react';
+import { FacebookIcon, InstagramIcon } from '@/components/ui/brand-icons';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -84,7 +85,7 @@ export default function ContactPage() {
                     target="_blank"
                     className="flex items-center gap-2 p-3 bg-pink-100 hover:bg-pink-200 rounded-lg transition-colors"
                   >
-                    <Instagram className="h-6 w-6 text-pink-600" />
+                    <InstagramIcon className="h-6 w-6 text-pink-600" />
                     <span className="font-semibold text-pink-800">Instagram</span>
                   </Link>
                   <Link
@@ -92,7 +93,7 @@ export default function ContactPage() {
                     target="_blank"
                     className="flex items-center gap-2 p-3 bg-blue-100 hover:bg-blue-200 rounded-lg transition-colors"
                   >
-                    <Facebook className="h-6 w-6 text-blue-600" />
+                    <FacebookIcon className="h-6 w-6 text-blue-600" />
                     <span className="font-semibold text-blue-800">Facebook</span>
                   </Link>
                 </div>
